@@ -37,7 +37,7 @@
     "commander": "^14.0.0",
     "cosmiconfig": "^9.0.0",
     "esbuild": "0.25.12",
-    "glob": "^11.0.0",
+    "glob": "^14.0.6",
     "oslllo-svg-fixer": "^6.0.1",
     "prettier": "^3.0.3",
     "rimraf": "^6.0.1",
